@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="AlertProject" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Username" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="SSF-Ky-Tho">
+                                <rect key="frame" x="44" y="220" width="305" height="34"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="34" id="4Bp-O9-6LA"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Password" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Cyo-fX-vsl">
+                                <rect key="frame" x="44" y="278" width="305" height="34"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="34" id="QNt-SQ-aog"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Password again" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="2DP-J7-AAK">
+                                <rect key="frame" x="44" y="340" width="305" height="34"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="34" id="yeq-tz-bXp"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Gf1-vT-07R">
+                                <rect key="frame" x="120" y="420" width="153" height="38"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Sign Up"/>
+                                <connections>
+                                    <action selector="signUpClicked:" destination="BYZ-38-t0r" eventType="touchUpInside" id="pxK-hl-lzd"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="User Sign Up" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hO0-jD-gIT">
+                                <rect key="frame" x="98" y="128" width="197" height="32"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="32" id="zZt-rW-Je9"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="19"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="hO0-jD-gIT" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="10" id="6wT-bf-VUQ"/>
+                            <constraint firstItem="Cyo-fX-vsl" firstAttribute="trailing" secondItem="2DP-J7-AAK" secondAttribute="trailing" id="BZI-gA-2zZ"/>
+                            <constraint firstItem="Cyo-fX-vsl" firstAttribute="top" secondItem="SSF-Ky-Tho" secondAttribute="bottom" constant="24" id="HRV-Ow-XUc"/>
+                            <constraint firstItem="hO0-jD-gIT" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="98" id="N4I-kr-92v"/>
+                            <constraint firstItem="SSF-Ky-Tho" firstAttribute="top" secondItem="hO0-jD-gIT" secondAttribute="bottom" constant="60" id="QF8-zw-76c"/>
+                            <constraint firstItem="SSF-Ky-Tho" firstAttribute="trailing" secondItem="Cyo-fX-vsl" secondAttribute="trailing" id="TVM-SB-JGG"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="Gf1-vT-07R" secondAttribute="bottom" constant="326" id="WFh-gv-DwD"/>
+                            <constraint firstItem="hO0-jD-gIT" firstAttribute="centerX" secondItem="SSF-Ky-Tho" secondAttribute="centerX" id="Y5L-Qh-yam"/>
+                            <constraint firstItem="2DP-J7-AAK" firstAttribute="centerX" secondItem="Gf1-vT-07R" secondAttribute="centerX" id="aQD-Dq-W2f"/>
+                            <constraint firstItem="SSF-Ky-Tho" firstAttribute="leading" secondItem="Cyo-fX-vsl" secondAttribute="leading" id="aiA-3i-XNN"/>
+                            <constraint firstItem="2DP-J7-AAK" firstAttribute="top" secondItem="Cyo-fX-vsl" secondAttribute="bottom" constant="28" id="jNt-U6-BvL"/>
+                            <constraint firstItem="SSF-Ky-Tho" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="44" id="mQd-n5-tpr"/>
+                            <constraint firstItem="Gf1-vT-07R" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="120" id="pIr-nm-MXu"/>
+                            <constraint firstItem="hO0-jD-gIT" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="rhF-YP-oOV"/>
+                            <constraint firstItem="Gf1-vT-07R" firstAttribute="top" secondItem="2DP-J7-AAK" secondAttribute="bottom" constant="46" id="try-hZ-1d6"/>
+                            <constraint firstItem="Cyo-fX-vsl" firstAttribute="leading" secondItem="2DP-J7-AAK" secondAttribute="leading" id="wy6-Sp-vXH"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="passwordAgainTest" destination="2DP-J7-AAK" id="c0u-O7-VSa"/>
+                        <outlet property="passwordText" destination="Cyo-fX-vsl" id="1Rd-U1-lfE"/>
+                        <outlet property="usernameText" destination="SSF-Ky-Tho" id="wyu-Y4-jyQ"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="135.1145038167939" y="90.845070422535215"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
